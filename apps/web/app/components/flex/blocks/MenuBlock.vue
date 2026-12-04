@@ -38,7 +38,7 @@
         <section v-if="menu.toppings.length" class="col-span-1 md:col-span-2 menu-toppings">
           <div class="menu-toppings__box h-full px-5 py-6 sm:px-6 sm:py-8 md:px-10 md:py-10" :class="menuBoxClasses">
             <div class="menu-toppings__inner flex flex-col md:flex-row md:items-start gap-6 md:gap-x-10 md:gap-y-0">
-              <h3 class="menu-toppings__title font-headline shrink-0 uppercase mb-0">TOPPINGS</h3>
+              <h3 class="menu-toppings__title font-headline shrink-0 uppercase mb-0">EXTRA TOPPINGS</h3>
               <div class="menu-toppings__grid flex-1 w-full min-w-0 gap-y-4 gap-x-8 md:gap-x-12">
                 <div
                   v-for="(item, itemIndex) in menu.toppings"
