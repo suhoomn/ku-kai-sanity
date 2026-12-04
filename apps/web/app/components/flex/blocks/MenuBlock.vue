@@ -525,7 +525,7 @@ const contentPaddingClasses = computed(() => {
   font-weight: 200;
   line-height: 1;
   letter-spacing: 0.02em;
-  color: #fff;
+  color: #F3EC26;
   text-align: left;
   align-self: flex-start;
 }
