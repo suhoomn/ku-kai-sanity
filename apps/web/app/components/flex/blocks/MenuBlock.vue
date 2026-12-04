@@ -405,11 +405,22 @@ const contentPaddingClasses = computed(() => {
   container-type: inline-size;
 }
 
-.menu-grid :deep(.menu-featured__title--vegan) {
+/* Vegan title font options. The active one is chosen in FeaturedRamen.vue (VEGAN_TITLE_FONT). */
+.menu-grid :deep(.menu-featured__title--vegan.menu-featured__title--font-headline) {
+  font-family: var(--theme-font_headlines_font_family, 'Montserrat', sans-serif);
+  font-weight: 200;
+  letter-spacing: 0.02em;
+  text-transform: uppercase;
+}
+
+.menu-grid :deep(.menu-featured__title--vegan.menu-featured__title--font-yuji) {
   font-family: 'Yuji Boku', serif;
   font-weight: 300;
   letter-spacing: 0.01em;
   text-transform: none;
+}
+
+.menu-grid :deep(.menu-featured__title--vegan) {
   text-align: center;
   white-space: normal;
   overflow-wrap: anywhere;

@@ -17,7 +17,7 @@
           class="menu-featured__title text-[#F3EC26]"
           :class="
             variant === 'vegan'
-              ? 'menu-featured__title--vegan font-yuji'
+              ? `menu-featured__title--vegan menu-featured__title--font-${VEGAN_TITLE_FONT}`
               : 'menu-featured__title--kukai font-display'
           "
         >
@@ -61,6 +61,12 @@
 
 <script setup>
 import { computed } from 'vue';
+
+// Font for the vegan ramen title.
+// 'headline' = Montserrat thin (same as the EXTRA TOPPINGS title)
+// 'yuji'     = Yuji Boku (the previous handwritten style)
+// To switch back to Yuji Boku, change 'headline' to 'yuji'.
+const VEGAN_TITLE_FONT = 'headline';
 
 const props = defineProps({
   ramen: {
@@ -125,11 +131,6 @@ function formatMenuPrice(price) {
   transform: translateY(calc(-100% - var(--menu-promo-gap, 0.25em)));
 }
 
-.menu-featured__title--vegan {
-  font-weight: 300;
-  letter-spacing: 0.01em;
-  text-transform: none;
-}
 
 /* Overlap + spacing driven by MenuBlock CSS variables via :deep */
 .menu-featured__below-title {
