@@ -522,7 +522,7 @@ const contentPaddingClasses = computed(() => {
     var(--menu-topping-title-fluid),
     var(--menu-topping-title-max)
   );
-  font-weight: 200;
+  font-weight: 600;
   line-height: 1;
   letter-spacing: 0.02em;
   color: #F3EC26;
