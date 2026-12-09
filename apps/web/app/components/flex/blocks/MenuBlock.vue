@@ -408,7 +408,7 @@ const contentPaddingClasses = computed(() => {
 /* Vegan title font options. The active one is chosen in FeaturedRamen.vue (VEGAN_TITLE_FONT). */
 .menu-grid :deep(.menu-featured__title--vegan.menu-featured__title--font-headline) {
   font-family: var(--theme-font_headlines_font_family, 'Montserrat', sans-serif);
-  font-weight: 200;
+  font-weight: 600;
   letter-spacing: 0.02em;
   text-transform: uppercase;
 }
